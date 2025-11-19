@@ -34,6 +34,7 @@ export const Footer: React.FC = () => {
                 <FlexWrapper justify={"space-between"} align={"center"}>
                     <FlexWrapper direction={"column"} gap={"20px"}>
                         <a href="mailto:www.sofalist21@gmail.com">
+
                             <img src={mail}/>
                             www.sofalist21@gmail.com
                         </a>
