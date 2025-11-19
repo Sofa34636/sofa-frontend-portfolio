@@ -15,7 +15,7 @@ export const Training = () => {
                         <University>
                             <Subtitle>Университет ДВФУ</Subtitle>
                             <span>Бакалавр</span>
-                            <span>  Сен 1021 - Июл 2025</span>
+                            <span>  Сен 2021 - Июл 2025</span>
 
                         </University>
                         <TrainingBLocText>
@@ -26,13 +26,29 @@ export const Training = () => {
                         </TrainingBLocText>
                     </FlexWrapper>
                 </TrainingContent>
+                <TrainingContent>
+                    <FlexWrapper justify={"space-between"} gap={"20px"}>
+                        <University>
+                            <Subtitle>Университет ДВФУ</Subtitle>
+                            <span>Магистратура</span>
+                            <span>  Сен 2025 - Июл 2027</span>
+                        </University>
+                        <TrainingBLocText>
+                            <Subtitle>Цифровое искусство</Subtitle>
+                            <Text> Магистерская программа, ориентированная на подготовку экспертов в области разработки
+                                цифровых визуальных проектов и мультимедийных решений. В ходе обучения студенты
+                                углубляют навыки работы с цифровой графикой, анимацией, 3D-моделированием, визуальными
+                                эффектами.</Text>
+                        </TrainingBLocText>
+                    </FlexWrapper>
+                </TrainingContent>
             </Container>
         </TrainingSection>
     );
 };
 
 const TrainingSection = styled.section`
-position: relative;
+    position: relative;
 `
 const TrainingContent = styled.div`
     background: ${theme.colors.fontWhite};

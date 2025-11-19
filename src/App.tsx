@@ -5,7 +5,6 @@ import {Works} from "./sections/works/Works";
 import {Footer} from "./layout/footer/Footer";
 import {Languages} from "./sections/languages/Languages";
 import {Training} from "./sections/training/Training";
-import {Contacts} from "./sections/contact/Contact";
 import {Particle} from "./components/Particle.tsx";
 import {GoTopBtn} from "./components/GoTopBtn.tsx";
 
@@ -18,9 +17,9 @@ function App() {
             <Training/>
             <Languages/>
             <Skills/>
-            <Works/>
+            {/*<Works/>*/}
             {/*<Testimony/>*/}
-            <Contacts/>
+            {/*<Contacts/>*/}
             <Footer/>
             <GoTopBtn/>
         </div>

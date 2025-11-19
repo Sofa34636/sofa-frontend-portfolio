@@ -31,14 +31,13 @@ export const Header: React.FC = () => {
                     { width < breakpoint ? <MobileMenu/> : <DesktopMenu/>}
 
                     <S.Images>
-
-                        <S.Link href="#" >
+                        <S.Link href="https://t.me/Ssoonikkk" >
                             <Icon iconId={'telegram'} width={'35'} height={'35'} viewBox={"0 0 35 30"}/>
                         </S.Link>
-                        <S.Link href="#">
+                        <S.Link href="https://github.com/Sofa34636">
                             <Icon iconId={'github'} width={'35'} height={'35'}/>
                         </S.Link>
-                        <S.Link href="#">
+                        <S.Link href="https://discord.com/users/slonik7143">
                             <Icon iconId={'discord'} width={'35'} height={'35'}/>
                         </S.Link>
                     </S.Images>

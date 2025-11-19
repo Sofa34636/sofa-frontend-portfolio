@@ -3,10 +3,7 @@ import {S} from "./Menu_Styles";
 
 
 const items = [
-    {title: "Обучение", href: "training"}, {title: "Навыки", href: "languages"}, {
-        title: "Проекты",
-        href: "works"
-    }, {title: "Контакты", href: "contacts"}];
+    {title: "Обучение", href: "training"}, {title: "Навыки", href: "languages"},  {title: "Контакты", href: "contacts"}];
 
 export const Menu: React.FC = () => {
     return (

@@ -6,6 +6,7 @@ export default defineConfig({
     react({
       babel: {
         plugins: ["babel-plugin-styled-components"],
+
       },
     }),
   ],
@@ -14,5 +15,5 @@ export default defineConfig({
       "@": "/src",
     },
   },
-  base: "/web-portfolio/",
+  base: "./",
 });

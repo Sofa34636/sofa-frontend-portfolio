@@ -9,22 +9,27 @@ import mail from "../../assets/images/mail.png";
 const SocialItemsData = [
 
     {
-        iconId: "github",
-        viewBox: '0 0 32 32'
+        iconId: "telegram",
+        viewBox: "0 0 35 30",
+        href: "https://t.me/Ssoonikkk"
     },
     {
-        iconId: "telegram",
-        viewBox: "0 0 35 30"
+        iconId: "github",
+        viewBox: '0 0 32 32',
+        href: "https://github.com/Sofa34636"
     },
     {
         iconId: "discord",
-        viewBox: '0 0 32 32'
+        viewBox: '0 0 32 32',
+        href: "https://discord.com/users/slonik7143"
     },
+
 ]
+
 
 export const Footer: React.FC = () => {
     return (
-        <S.Footer>
+        <S.Footer id="contacts">
             <Container>
                 <FlexWrapper justify={"space-between"} align={"center"}>
                     <FlexWrapper direction={"column"} gap={"20px"}>
