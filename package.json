@@ -3,7 +3,7 @@
   "private": true,
   "version": "0.0.0",
   "type": "module",
-  "homepage": "https://Sofa34636.github.io/web-portfolio",
+  "homepage": "https://Sofa34636.github.io/sofa-frontend-portfolio/",
   "scripts": {
     "predeploy": "npm run build",
     "deploy": "gh-pages -d dist",
